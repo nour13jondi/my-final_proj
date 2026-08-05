@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Product details page for Simple Store">
+    <title>Product Details - Simple Store</title>
+    <link rel="stylesheet" href="../css/style.css">
+  <script src="../Js/script.js"></script></head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <h1>online store</h1>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html" target="_blank">Home</a></li>
+                    <li><a href="cart.html" target="_blank">Cart (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container product-details">
+        <a href="index.html" class="back-button" target="_blank">← Back to Products</a>
+        
+        <section aria-labelledby="product-heading">
+            <div class="product-detail-container">
+                <div class="product-image-container">
+                    <img src="../images/iphon15.jpg" alt="iPhone 15 smartphone" id="detail-product-image"> 
+                </div>
+                
+                <div class="product-info">
+                    <h2 id="detail-product-name">iPhone 15</h2>
+                    <p class="price" id="detail-product-price">$999.99</p>
+                    <div class="description" id="detail-product-description">
+                        <p>The iPhone 15 features our most advanced camera system, a magical new way to interact with your phone, and industry-leading durability.</p>
+                        <ul>
+                            <li>6.1-inch Super Retina XDR display</li>
+                            <li>A16 Bionic chip with 5-core GPU</li>
+                            <li>Advanced dual-camera system</li>
+                            <li>All-day battery life</li>
+                        </ul>
+                    </div>
+                    <button class="add-to-cart" id="detail-add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 E-Commerce Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

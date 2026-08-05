@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Samsung A16 product details">
+    <title>Samsung A16 - Simple Store</title>
+    <link rel="stylesheet" href="../css/style.css">
+  <script src="../Js/script.js"></script></head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <h1>online store</h1>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html" target="_blank">Home</a></li>
+                    <li><a href="cart.html" target="_blank">Cart (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container product-details">
+        <a href="index.html" class="back-button">← Back to Products</a>
+        
+        <section aria-labelledby="product-heading">
+            <div class="product-detail-container">
+                <div class="product-image-container">
+                    <img src="../images/samsongA16.jpg" alt="Samsung A16 smartphone" id="detail-product-image" > 
+                </div>
+                
+                <div class="product-info">
+                    <h2 id="detail-product-name">Samsung A16</h2>
+                    <p class="price" id="detail-product-price">$199.99</p>
+                    <div class="description" id="detail-product-description">
+                        <p>The Samsung A16 is a perfect balance of performance and affordability, featuring a crisp display, long-lasting battery, and a sleek design ideal for everyday use.</p>
+                        <ul>
+                            <li>6.4-inch HD+ Display</li>
+                            <li>5000mAh Battery</li>
+                            <li>Triple Camera Setup</li>
+                            <li>MediaTek Helio G37 Processor</li>
+                            <li>4GB RAM + 64GB Storage</li>
+                        </ul>
+                    </div>
+
+                    <button class="add-to-cart" id="detail-add-to-cart" data-id="1" onclick="addToCart('samsongA16')">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 E-Commerce Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

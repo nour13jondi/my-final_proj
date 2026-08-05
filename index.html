@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Simple E-Commerce Store - Browse our selection of quality products">
+    <title>Simple E-Commerce Store</title>
+    <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js"></script>
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <h1>An online store for selling modern mobile devices</h1>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="cart.html" target="_blank">Cart (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <hr>
+    <main class="container">
+        <section aria-labelledby="products-heading">
+            <h2 id="products-heading">Our Products</h2>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <article class="product-card">
+                    <a href="product1-details.html">
+                        <img src="../images/samsongA16.jpg" alt="Samsung A16 smartphone" class="product-image">
+                        <h3>Samsung A16</h3>
+                        <p class="price">$199.99</p>
+                    </a>
+                    <button class="add-to-cart" data-id="1">Add to Cart</button>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="product-card">
+                    <a href="product2-details.html">
+                        <img src="../images/samsongA23.jpg" alt="Samsung A23 smartphone" class="product-image">
+                        <h3>Samsung A23</h3>
+                        <p class="price">$299.99</p>
+                    </a>
+                    <button class="add-to-cart" data-id="2">Add to Cart</button>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="product-card">
+                    <a href="product3-details.html">
+                        <img src="../images/iphon15.jpg" alt="iPhone 15 smartphone" class="product-image">
+                        <h3>iPhone 15</h3>
+                        <p class="price">$999.99</p>
+                    </a>
+                    <button class="add-to-cart" data-id="3">Add to Cart</button>
+                </article>
+            </div>
+        </section>
+    </main>
+    <hr>
+    <br>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p style="text-align: center;">&copy; 2025 E-Commerce Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

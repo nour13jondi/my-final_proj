@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Samsung A23 product details">
+    <title>Samsung A23 - Simple Store</title>
+    <link rel="stylesheet" href="../css/style.css">
+  <script src="../Js/script.js"></script></head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <h1>online store</h1>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html" target="_blank">Home</a></li>
+                    <li><a href="cart.html" target="_blank">Cart (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container product-details">
+        <a href="index.html" class="back-button" target="_blank">← Back to Products</a>
+        
+        <section aria-labelledby="product-heading">
+            <div class="product-detail-container">
+                <div class="product-image-container">
+                    <img src="../images/samsongA23.jpg" alt="Samsung A23 smartphone" id="detail-product-image"> 
+                </div>
+                
+                <div class="product-info">
+                    <h2 id="detail-product-name">Samsung A23</h2>
+                    <p class="price" id="detail-product-price">$299.99</p>
+                    <div class="description" id="detail-product-description">
+                        <p>The Samsung A23 offers enhanced performance with its advanced camera system and powerful processor, perfect for multitasking and mobile gaming.</p>
+                        <ul>
+                            <li>6.6-inch FHD+ Display</li>
+                            <li>5000mAh Battery with 25W Fast Charging</li>
+                            <li>Quad Camera Setup (50MP Main)</li>
+                            <li>Snapdragon 680 Processor</li>
+                            <li>6GB RAM + 128GB Storage</li>
+                        </ul>
+                    </div>
+                    <button class="add-to-cart" id="detail-add-to-cart" data-id="2">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 E-Commerce Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
